@@ -188,3 +188,4 @@ print("Clusters created:", df['cluster'].nunique())
 
 print("Spotify Song Recommendation System Successfully Built!")
 print("Using audio features, clustering, and cosine similarity.")
+#streamlit run app.py
